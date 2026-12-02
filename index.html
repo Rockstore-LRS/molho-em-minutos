@@ -1,0 +1,134 @@
+<div class="molho-landing">
+  <style>
+    .molho-landing {
+      --g: #10382d;
+      --o: #ee9d68;
+      --c: #fbf7ef;
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 17px;
+      line-height: 1.6;
+      color: #1b2a24;
+      background: var(--c);
+    }
+    .molho-landing *, .molho-landing *::before, .molho-landing *::after {
+      box-sizing: border-box;
+    }
+    .molho-landing header {
+      background: var(--g);
+      color: #ffffff;
+      padding: 72px 20px;
+      text-align: center;
+    }
+    .molho-landing h1 {
+      font-size: clamp(2.2rem, 6vw, 4.8rem);
+      line-height: 1.04;
+      max-width: 850px;
+      margin: 0 auto 16px;
+      color: #ffffff;
+    }
+    .molho-landing h2, .molho-landing h3 {
+      color: var(--g);
+      margin-top: 0;
+    }
+    .molho-landing main {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 25px;
+    }
+    .molho-landing .btn {
+      display: inline-block;
+      background: var(--o);
+      padding: 16px 26px;
+      border-radius: 99px;
+      color: #10382d;
+      font-weight: bold;
+      text-decoration: none;
+    }
+    .molho-landing .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 14px;
+    }
+    .molho-landing .card {
+      background: #ffffff;
+      padding: 22px;
+      border-radius: 18px;
+      margin: 16px 0;
+    }
+    .molho-landing .price {
+      font-size: 2.5rem;
+      font-weight: bold;
+      color: var(--g);
+      margin: 12px 0 18px;
+    }
+    .molho-landing .muted {
+      font-size: 0.9rem;
+      opacity: 0.85;
+    }
+  </style>
+
+  <header>
+    <p>GUIA DIGITAL • ACESSO IMEDIATO</p>
+    <h1>Mais sabor no prato. Menos tempo pensando no molho.</h1>
+    <p>20 receitas simples para acompanhar refeições do dia a dia.</p>
+    <a class="btn" href="https://pay.cakto.com.br/3992dad_1403267">Quero meu guia</a>
+    <p>PDF digital • leitura no celular • pagamento único</p>
+  </header>
+
+  <main>
+    <h2>Você abre a geladeira e tudo parece igual?</h2>
+    <p>Às vezes, uma refeição simples só precisa de um bom acompanhamento. O <b>Molho em Minutos</b> reúne combinações práticas com ingredientes comuns e instruções objetivas.</p>
+
+    <div class="grid">
+      <div class="card">
+        <h3>20 receitas diretas</h3>
+        <p>Ingredientes, preparo e sugestões para servir.</p>
+      </div>
+      <div class="card">
+        <h3>Organização simples</h3>
+        <p>Combinações, lista-base e plano de cinco dias.</p>
+      </div>
+      <div class="card">
+        <h3>Feito para consultar</h3>
+        <p>PDF acessível no celular, tablet ou computador.</p>
+      </div>
+    </div>
+
+    <section class="card">
+      <h2>Você recebe</h2>
+      <ul>
+        <li>eBook com 20 receitas</li>
+        <li>Guia de combinações</li>
+        <li>Plano de 5 dias e lista-base</li>
+      </ul>
+    </section>
+
+    <section class="card" id="comprar">
+      <h2>Leve o guia para sua cozinha</h2>
+      <p>Pagamento único, sem mensalidade.</p>
+      <div class="price">R$ 9,90</div>
+      <a class="btn" href="https://pay.cakto.com.br/3992dad_1403267">Comprar e acessar</a>
+      <p class="muted">Checkout seguro via Cakto com liberação após confirmação do pagamento.</p>
+    </section>
+
+    <h2>Perguntas frequentes</h2>
+    <details class="card">
+      <summary>Como recebo?</summary>
+      <p>Você recebe o acesso por e-mail/plataforma logo após a confirmação do pagamento.</p>
+    </details>
+    <details class="card">
+      <summary>Preciso de itens especiais?</summary>
+      <p>Não. Ingredientes comuns; tahine é opcional.</p>
+    </details>
+    <details class="card">
+      <summary>Posso ler no celular?</summary>
+      <p>Sim, em qualquer leitor de PDF.</p>
+    </details>
+    <details class="card">
+      <summary>Há garantia?</summary>
+      <p>Sim, conforme o prazo de reembolso informado na página de checkout da Cakto.</p>
+    </details>
+
+    <p class="muted">Guia culinário informativo. Adapte receitas e confira alergênicos.</p>
+  </main>
+</div>
